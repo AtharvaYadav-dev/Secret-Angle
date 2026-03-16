@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF8C00;
+  --color-primary-hover: #e67e00;
+  --color-secondary: #FFFFFF;
+  --color-accent-success: #4CAF50;
+  --color-accent-trust: #0047AB;
+  
+  --color-background-beige: #FDF8F1;
+  --color-charcoal: #1A1A1A;
+  
+  --font-headings: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  
+  --radius-card: 16px;
+  --radius-btn: 12px;
+  
+  --shadow-soft: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px -3px rgba(0, 0, 0, 0.03);
+}
+
+@layer base {
+  body {
+    @apply bg-background-beige text-charcoal font-body text-[18px] antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headings font-bold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white py-3 px-8 rounded-btn font-bold transition-all shadow-md hover:scale-[1.02] active:scale-95 disabled:opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply bg-white border-2 border-primary/20 text-charcoal py-3 px-8 rounded-btn font-bold hover:bg-primary/5 transition-all;
+  }
+  
+  .card {
+    @apply bg-white rounded-card shadow-soft p-6 border border-primary/5;
+  }
+  
+  .container-v4 {
+    @apply max-w-[1200px] mx-auto px-6;
+  }
+}
